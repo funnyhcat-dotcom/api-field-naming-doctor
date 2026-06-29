@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">api-field-naming-doctor</title>
+  <desc id="desc">CLI checker for API field naming documentation quality</desc>
+  <rect width="1200" height="630" fill="#111827"/>
+  <circle cx="1000" cy="130" r="210" fill="#a855f7" opacity="0.24"/>
+  <circle cx="150" cy="520" r="230" fill="#14b8a6" opacity="0.18"/>
+  <text x="80" y="170" fill="#c4b5fd" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">zero-dependency CLI</text>
+  <text x="80" y="270" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800">api-field-naming-doctor</text>
+  <text x="84" y="350" fill="#d1d5db" font-family="Arial, Helvetica, sans-serif" font-size="34">Audit JSON field naming conventions before they drift</text>
+  <rect x="80" y="420" width="890" height="86" rx="18" fill="#0f172a" stroke="#334155"/>
+  <text x="116" y="474" fill="#5eead4" font-family="Menlo, Consolas, monospace" font-size="30">npx api-field-naming-doctor docs/naming.md</text>
+</svg>
